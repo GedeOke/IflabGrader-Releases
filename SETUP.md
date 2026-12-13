@@ -1,10 +1,10 @@
 ﻿<p align="center">
-  <img src="assets/logo.png" alt="IFLab Grader Logo" width="84" />
+  <img src="assets/logo.png" alt="MIRA Logo" width="84" />
 </p>
 
-# Panduan Setup Pengguna Baru (`IflabGrader CLI`)
+# Panduan Setup Pengguna Baru (`MIRA â€” Mira.exe`)
 
-Panduan ini disusun untuk asisten praktikum IFLab Gunadarma yang baru pertama kali memasang `IflabGrader.Cli.exe` di Windows. Seluruh langkah cukup dilakukan sekali; setelah itu pemakaian harian tinggal memilih menu **Auto (1-Klik)** atau **Backup Asisten**.
+Panduan ini disusun untuk asisten praktikum IFLab Gunadarma yang baru pertama kali memasang **MIRA** (*Moodle IFLab Review Assistant*, `Mira.exe`) di Windows. Seluruh langkah cukup dilakukan sekali; setelah itu pemakaian harian tinggal memilih menu **Auto (1-Klik)** atau **Backup Asisten**.
 
 ---
 
@@ -23,7 +23,7 @@ Panduan ini disusun untuk asisten praktikum IFLab Gunadarma yang baru pertama ka
 ## Langkah 1: Unduh dan Ekstrak Aplikasi
 
 1. Buka halaman [GitHub Releases](https://github.com/GedeOke/IflabGrader-Releases/releases/latest).
-2. Unduh file `IflabGrader-v2.0.0-win-x64.zip`.
+2. Unduh file `Mira-v2.2.0-win-x64.zip`.
 3. Ekstrak ke satu folder khusus, misalnya `D:\IFLAB\IflabGrader\`.
 4. Buat satu subfolder kosong bernama `secrets` di dalamnya.
 
@@ -31,7 +31,7 @@ Struktur folder akhir setelah semua langkah selesai:
 
 ```text
 D:\IFLAB\IflabGrader\
-â”œâ”€â”€ IflabGrader.Cli.exe
+â”œâ”€â”€ Mira.exe
 â”œâ”€â”€ agy.exe                          # opsional: jika memakai Antigravity CLI lokal
 â”œâ”€â”€ appsettings.json                 # disalin dari appsettings.example.json
 â”œâ”€â”€ appsettings.example.json
@@ -65,7 +65,7 @@ codex login
 codex login status
 ```
 
-Jika perintah status/models di atas berhasil, AI CLI sudah siap dipakai. Kamu bisa berpindah provider kapan saja melalui menu **Workspace > Ganti AI Provider** di dalam `IflabGrader.Cli.exe`.
+Jika perintah status/models di atas berhasil, AI CLI sudah siap dipakai. Kamu bisa berpindah provider kapan saja melalui menu **Workspace > Ganti AI Provider** di dalam `Mira.exe`.
 
 ---
 
@@ -89,7 +89,7 @@ Langkah ini gratis dan hanya perlu dilakukan satu kali per akun Google:
 
 ## Langkah 4: Konfigurasi `appsettings.json`
 
-1. Salin `appsettings.example.json` menjadi `appsettings.json` di folder yang sama dengan `IflabGrader.Cli.exe`.
+1. Salin `appsettings.example.json` menjadi `appsettings.json` di folder yang sama dengan `Mira.exe`.
 2. Buka `appsettings.json` dengan Notepad atau VS Code, lalu sesuaikan field berikut:
 
 | Bagian | Field | Isi yang Diharapkan |
@@ -151,7 +151,7 @@ Contoh konfigurasi minimal untuk 1 kelas:
 Jalankan aplikasi dari folder instalasi:
 
 ```powershell
-D:\IFLAB\IflabGrader\IflabGrader.Cli.exe
+D:\IFLAB\IflabGrader\Mira.exe
 ```
 
 1. Pada pemakaian pertama, robot akan meminta **Aktivasi Lisensi**: paste 1 baris **License Key** (`IFLAB....`) yang diberikan oleh Gede Oke lalu tekan **Enter**. Jika valid, kunci otomatis tersimpan di `appsettings.json` (`License.Key`).
