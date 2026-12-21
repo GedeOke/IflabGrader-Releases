@@ -23,7 +23,7 @@ Panduan ini disusun untuk asisten praktikum IFLab Gunadarma yang baru pertama ka
 ## Langkah 1: Unduh dan Ekstrak Aplikasi
 
 1. Buka halaman [GitHub Releases](https://github.com/GedeOke/IflabGrader-Releases/releases/latest).
-2. Unduh file `Mira-v2.2.0-win-x64.zip`.
+2. Unduh file `Mira-v2.3.0-win-x64.zip`.
 3. Ekstrak ke satu folder khusus, misalnya `D:\IFLAB\IflabGrader\`.
 4. Buat satu subfolder kosong bernama `secrets` di dalamnya.
 
@@ -176,4 +176,5 @@ D:\IFLAB\IflabGrader\Mira.exe
 | **Penilaian AI CLI gagal (binary tidak ditemukan / belum login)** | `agy` atau `codex` belum terpasang di PATH atau sesi login belum aktif. | Jalankan `agy models` atau `codex login status` di PowerShell, atau pindah provider lewat menu **Workspace > Ganti AI Provider**. |
 | **Aktivasi Lisensi Ditolak / Kadaluarsa** | License key terpotong, sudah melewati tanggal `exp`, atau `Assistant.Name` / `Moodle.Username` di `appsettings.json` tidak cocok dengan identitas lisensi. | Pastikan key disalin utuh tanpa spasi tambahan dan `Assistant.Name` sesuai. Jika sudah kadaluarsa, minta key semester baru ke pemilik aplikasi. |
 | **Push diblokir karena `NPM Mismatch`** | Nomor NPM di spreadsheet bergeser atau berbeda dengan akun Moodle mahasiswa tersebut. | Periksa nama mahasiswa pada tabel `review`/`summary`. Jika sudah benar orangnya, jalankan ulang dengan opsi izinkan NPM mismatch (`y` atau `--allow-npm-mismatch`). |
+
 

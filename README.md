@@ -1,11 +1,11 @@
-<p align="center">
+﻿<p align="center">
   <img src="assets/logo.png" alt="MIRA Logo" width="110" />
 </p>
 
-# MIRA — Moodle IFLab Review Assistant
+# MIRA â€” Moodle IFLab Review Assistant
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square)](https://github.com/GedeOke/IflabGrader-Releases/releases)
-[![Release](https://img.shields.io/badge/Release-v2.2.0-5B142A?style=flat-square)](https://github.com/GedeOke/IflabGrader-Releases/releases/tag/v2.2.0)
+[![Release](https://img.shields.io/badge/Release-v2.3.0-5B142A?style=flat-square)](https://github.com/GedeOke/IflabGrader-Releases/releases/tag/v2.3.0)
 
 **MIRA** (*Moodle IFLab Review Assistant*, `Mira.exe`) adalah CLI untuk automasi penilaian praktikum Gunadarma IFLab (`praktikum-iflab.gunadarma.ac.id`) dan sinkronisasi nilai Google Sheets / Drive `.xlsx`, ditenagai Pure CLI AI lokal (**Antigravity CLI `agy`** atau **OpenAI Codex CLI `codex`**).
 
@@ -27,8 +27,9 @@
 
 ## Quick Start
 
-1. Download `Mira-v2.2.0-win-x64.zip` dari [Releases](https://github.com/GedeOke/IflabGrader-Releases/releases/latest).
+1. Download `Mira-v2.3.0-win-x64.zip` dari [Releases](https://github.com/GedeOke/IflabGrader-Releases/releases/latest).
 2. Ekstrak ke folder khusus (misalnya `D:\IFLAB\IflabGrader\`), salin `appsettings.example.json` menjadi `appsettings.json`, lalu lengkapi kredensial Moodle, Google OAuth JSON (`secrets\google-oauth-client.json`), `Assistant.Name`, dan link `Spreadsheets`.
 3. Jalankan `Mira.exe` dan paste **License Key** (`IFLAB....`) saat diminta pada aktivasi pertama (otomatis tersimpan ke `appsettings.json`).
 
 Lihat langkah detail dan troubleshooting di [SETUP.md](SETUP.md).
+
